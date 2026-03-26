@@ -1,0 +1,623 @@
+{
+    "id": "c5de5bd1-c745-4d19-aa7f-d16e3681213e",
+    "config": {
+        "repeatedMessage": {
+            "repeatedMessageItems": [
+                {
+                    "content": "This is a repeating message number 1",
+                    "weight": 0.1
+                },
+                {
+                    "content": "This is a repeating message number 3",
+                    "weight": 0.3
+                },
+                {
+                    "content": "This is a repeating message number 2",
+                    "weight": 0.2
+                }
+            ],
+            "repeatedMessageType": 3
+        },
+        "connector": {
+            "shortName": "llm.multi",
+            "longName": "",
+            "description": "",
+            "packageType": 2,
+            "parameters": [
+                {
+                    "key": "selection_type",
+                    "shortName": "selection_type",
+                    "type": "enum",
+                    "value": {
+                        "floatValue": null,
+                        "intValue": null,
+                        "stringValue": null,
+                        "boolValue": null,
+                        "enumValue": {
+                            "stringValue": "circular",
+                            "moduleValue": null,
+                            "metadata": null
+                        },
+                        "listValue": null,
+                        "metadata": null
+                    }
+                },
+                {
+                    "key": "llms",
+                    "shortName": "llms",
+                    "type": "list",
+                    "value": {
+                        "floatValue": null,
+                        "intValue": null,
+                        "stringValue": null,
+                        "boolValue": null,
+                        "enumValue": null,
+                        "listValue": {
+                            "parameterValues": [
+                                {
+                                    "parameterItems": [
+                                        {
+                                            "key": "weight",
+                                            "shortName": "weight",
+                                            "type": "float",
+                                            "value": {
+                                                "floatValue": 2,
+                                                "intValue": null,
+                                                "stringValue": null,
+                                                "boolValue": null,
+                                                "enumValue": null,
+                                                "listValue": null,
+                                                "metadata": null
+                                            }
+                                        },
+                                        {
+                                            "key": "llm",
+                                            "shortName": "llm",
+                                            "type": "enum",
+                                            "value": {
+                                                "floatValue": null,
+                                                "intValue": null,
+                                                "stringValue": null,
+                                                "boolValue": null,
+                                                "enumValue": {
+                                                    "stringValue": null,
+                                                    "moduleValue": {
+                                                        "shortName": "llm.anthropic",
+                                                        "longName": "",
+                                                        "description": "",
+                                                        "packageType": 2,
+                                                        "parameters": [
+                                                            {
+                                                                "key": "token",
+                                                                "shortName": "token",
+                                                                "type": "str",
+                                                                "value": {
+                                                                    "floatValue": null,
+                                                                    "intValue": null,
+                                                                    "stringValue": "Anthropic Connector - Token",
+                                                                    "boolValue": null,
+                                                                    "enumValue": null,
+                                                                    "listValue": null,
+                                                                    "metadata": null
+                                                                }
+                                                            },
+                                                            {
+                                                                "key": "model",
+                                                                "shortName": "model",
+                                                                "type": "enum",
+                                                                "value": {
+                                                                    "floatValue": null,
+                                                                    "intValue": null,
+                                                                    "stringValue": null,
+                                                                    "boolValue": null,
+                                                                    "enumValue": {
+                                                                        "stringValue": "claude-opus-4-6",
+                                                                        "moduleValue": null,
+                                                                        "metadata": null
+                                                                    },
+                                                                    "listValue": null,
+                                                                    "metadata": null
+                                                                }
+                                                            }
+                                                        ]
+                                                    },
+                                                    "metadata": null
+                                                },
+                                                "listValue": null,
+                                                "metadata": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "parameterItems": [
+                                        {
+                                            "key": "weight",
+                                            "shortName": "weight",
+                                            "type": "float",
+                                            "value": {
+                                                "floatValue": 1,
+                                                "intValue": null,
+                                                "stringValue": null,
+                                                "boolValue": null,
+                                                "enumValue": null,
+                                                "listValue": null,
+                                                "metadata": null
+                                            }
+                                        },
+                                        {
+                                            "key": "llm",
+                                            "shortName": "llm",
+                                            "type": "enum",
+                                            "value": {
+                                                "floatValue": null,
+                                                "intValue": null,
+                                                "stringValue": null,
+                                                "boolValue": null,
+                                                "enumValue": {
+                                                    "stringValue": null,
+                                                    "moduleValue": {
+                                                        "shortName": "llm.openai",
+                                                        "longName": "",
+                                                        "description": "",
+                                                        "packageType": 2,
+                                                        "parameters": [
+                                                            {
+                                                                "key": "token",
+                                                                "shortName": "token",
+                                                                "type": "str",
+                                                                "value": {
+                                                                    "floatValue": null,
+                                                                    "intValue": null,
+                                                                    "stringValue": "OpenAI Connector - Token",
+                                                                    "boolValue": null,
+                                                                    "enumValue": null,
+                                                                    "listValue": null,
+                                                                    "metadata": null
+                                                                }
+                                                            },
+                                                            {
+                                                                "key": "model",
+                                                                "shortName": "model",
+                                                                "type": "enum",
+                                                                "value": {
+                                                                    "floatValue": null,
+                                                                    "intValue": null,
+                                                                    "stringValue": null,
+                                                                    "boolValue": null,
+                                                                    "enumValue": {
+                                                                        "stringValue": "gpt-5.2",
+                                                                        "moduleValue": null,
+                                                                        "metadata": null
+                                                                    },
+                                                                    "listValue": null,
+                                                                    "metadata": null
+                                                                }
+                                                            }
+                                                        ]
+                                                    },
+                                                    "metadata": null
+                                                },
+                                                "listValue": null,
+                                                "metadata": null
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "metadata": null
+                    }
+                }
+            ]
+        },
+        "solution": {
+            "shortName": "sol.codepython",
+            "longName": "",
+            "description": "",
+            "packageType": 3,
+            "parameters": [
+                {
+                    "key": "prefix",
+                    "shortName": "prefix",
+                    "type": "str",
+                    "value": {
+                        "floatValue": null,
+                        "intValue": null,
+                        "stringValue": "PythonCode_Prefix",
+                        "boolValue": null,
+                        "enumValue": null,
+                        "listValue": null,
+                        "metadata": null
+                    }
+                }
+            ]
+        },
+        "evaluator": {
+            "shortName": "eval.llmfeedback",
+            "longName": "",
+            "description": "",
+            "packageType": 1,
+            "parameters": [
+                {
+                    "key": "feedback_msg_template",
+                    "shortName": "feedback_msg_template",
+                    "type": "markdown",
+                    "value": {
+                        "floatValue": null,
+                        "intValue": null,
+                        "stringValue": "Please rate the following output on a scale from 1 to 10. 1 being the worst you've ever seen and 10 being the best one. Also give an explanation of your rating and potential advice for improvement. The template for the rating is the following:\nRating: {value}\nExplanation: {explanation}\nAdvice: {advice} Please fill in {value}, {explanation} and {advice} fields.",
+                        "boolValue": null,
+                        "enumValue": null,
+                        "listValue": null,
+                        "metadata": null
+                    }
+                },
+                {
+                    "key": "keywords",
+                    "shortName": "keywords",
+                    "type": "enum",
+                    "value": null
+                },
+                {
+                    "key": "init_msg_template",
+                    "shortName": "init_msg_template",
+                    "type": "markdown",
+                    "value": null
+                },
+                {
+                    "key": "llm",
+                    "shortName": "llm",
+                    "type": "enum",
+                    "value": {
+                        "floatValue": null,
+                        "intValue": null,
+                        "stringValue": null,
+                        "boolValue": null,
+                        "enumValue": {
+                            "stringValue": null,
+                            "moduleValue": {
+                                "shortName": "llm.google",
+                                "longName": "",
+                                "description": "",
+                                "packageType": 2,
+                                "parameters": [
+                                    {
+                                        "key": "token",
+                                        "shortName": "token",
+                                        "type": "str",
+                                        "value": {
+                                            "floatValue": null,
+                                            "intValue": null,
+                                            "stringValue": "Google Connector - Token",
+                                            "boolValue": null,
+                                            "enumValue": null,
+                                            "listValue": null,
+                                            "metadata": null
+                                        }
+                                    },
+                                    {
+                                        "key": "model",
+                                        "shortName": "model",
+                                        "type": "enum",
+                                        "value": {
+                                            "floatValue": null,
+                                            "intValue": null,
+                                            "stringValue": null,
+                                            "boolValue": null,
+                                            "enumValue": {
+                                                "stringValue": "gemini-3-pro-preview",
+                                                "moduleValue": null,
+                                                "metadata": null
+                                            },
+                                            "listValue": null,
+                                            "metadata": null
+                                        }
+                                    }
+                                ]
+                            },
+                            "metadata": null
+                        },
+                        "listValue": null,
+                        "metadata": null
+                    }
+                }
+            ]
+        },
+        "tests": [
+            {
+                "shortName": "test.pimports",
+                "longName": "",
+                "description": "",
+                "packageType": 5,
+                "parameters": []
+            }
+        ],
+        "stoppingConditions": [
+            {
+                "shortName": "stop.condconsinvaliditers",
+                "longName": "",
+                "description": "",
+                "packageType": 4,
+                "parameters": [
+                    {
+                        "key": "value",
+                        "shortName": "value",
+                        "type": "int",
+                        "value": {
+                            "floatValue": null,
+                            "intValue": 5,
+                            "stringValue": null,
+                            "boolValue": null,
+                            "enumValue": null,
+                            "listValue": null,
+                            "metadata": null
+                        }
+                    }
+                ]
+            },
+            {
+                "shortName": "stop.condmaxiters",
+                "longName": "",
+                "description": "",
+                "packageType": 4,
+                "parameters": [
+                    {
+                        "key": "value",
+                        "shortName": "value",
+                        "type": "int",
+                        "value": {
+                            "floatValue": null,
+                            "intValue": 20,
+                            "stringValue": null,
+                            "boolValue": null,
+                            "enumValue": null,
+                            "listValue": null,
+                            "metadata": null
+                        }
+                    }
+                ]
+            }
+        ],
+        "analyses": [
+            {
+                "shortName": "anal.pcodelines",
+                "longName": "",
+                "description": "",
+                "packageType": 0,
+                "parameters": []
+            },
+            {
+                "shortName": "anal.llm",
+                "longName": "",
+                "description": "",
+                "packageType": 0,
+                "parameters": [
+                    {
+                        "key": "llm_prompt",
+                        "shortName": "llm_prompt",
+                        "type": "markdown",
+                        "value": {
+                            "floatValue": null,
+                            "intValue": null,
+                            "stringValue": "Cras at ipsum non orci varius fermentum. Nulla sit amet dolor ipsum. Mauris egestas tempus lectus ac elementum. Sed scelerisque mauris ante, tristique blandit odio scelerisque in. Sed pellentesque nec erat eget vulputate. Nullam dictum arcu vel quam ultricies, nec condimentum sem tristique. Phasellus orci nulla, rutrum et enim ultricies, fermentum rutrum lacus. Nullam rhoncus, diam consectetur pulvinar egestas, leo felis imperdiet purus, eget tristique ante ex in magna. Aliquam ligula ligula, efficitur eu lectus eu, dictum auctor leo. Mauris felis nisl, auctor at nisl ut, mollis efficitur massa.",
+                            "boolValue": null,
+                            "enumValue": null,
+                            "listValue": null,
+                            "metadata": null
+                        }
+                    },
+                    {
+                        "key": "llm",
+                        "shortName": "llm",
+                        "type": "enum",
+                        "value": {
+                            "floatValue": null,
+                            "intValue": null,
+                            "stringValue": null,
+                            "boolValue": null,
+                            "enumValue": {
+                                "stringValue": null,
+                                "moduleValue": {
+                                    "shortName": "llm.openai",
+                                    "longName": "",
+                                    "description": "",
+                                    "packageType": 2,
+                                    "parameters": [
+                                        {
+                                            "key": "token",
+                                            "shortName": "token",
+                                            "type": "str",
+                                            "value": {
+                                                "floatValue": null,
+                                                "intValue": null,
+                                                "stringValue": "OpenAI Connector - Token",
+                                                "boolValue": null,
+                                                "enumValue": null,
+                                                "listValue": null,
+                                                "metadata": null
+                                            }
+                                        },
+                                        {
+                                            "key": "model",
+                                            "shortName": "model",
+                                            "type": "enum",
+                                            "value": {
+                                                "floatValue": null,
+                                                "intValue": null,
+                                                "stringValue": null,
+                                                "boolValue": null,
+                                                "enumValue": {
+                                                    "stringValue": "gpt-4o",
+                                                    "moduleValue": null,
+                                                    "metadata": null
+                                                },
+                                                "listValue": null,
+                                                "metadata": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                "metadata": null
+                            },
+                            "listValue": null,
+                            "metadata": null
+                        }
+                    }
+                ]
+            }
+        ],
+        "stats": [],
+        "availableModules": [],
+        "name": "Test Task - Original_5 - Update",
+        "feedbackFromSolution": false,
+        "maxContextSize": -1,
+        "systemMessage": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id urna eget ante accumsan dignissim. Nullam non vehicula urna. Pellentesque sed ex tincidunt, aliquam velit ac, vestibulum mauris. Quisque maximus luctus suscipit. Aliquam pellentesque, nulla vel hendrerit placerat, mi neque dictum augue, sed faucibus libero ligula sit amet dolor. Phasellus eget feugiat dolor. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Aliquam at diam libero. Vestibulum efficitur at libero egestas scelerisque. Duis iaculis, ligula vitae scelerisque malesuada, erat orci accumsan nulla, nec elementum justo dolor a dui. Suspendisse blandit tristique feugiat. Morbi congue lacus ut fringilla interdum. Mauris volutpat erat non tincidunt tempus.",
+        "initialMessage": "Nulla nibh nisi, porta quis orci in, faucibus mattis mi. In hac habitasse platea dictumst. Vivamus vitae massa a est tempus rutrum sed vitae mauris. In a porttitor tellus. Etiam vel nisi id sem placerat fermentum. Pellentesque gravida est eu nunc lobortis, non lobortis neque rutrum. Vestibulum non nunc eget quam egestas varius vitae at turpis. Ut mattis finibus massa, id maximus lorem euismod vitae. Proin nec sollicitudin arcu. Aenean ultrices enim a risus rhoncus maximus. Etiam rhoncus, orci eget egestas iaculis, arcu ante sagittis nulla, quis faucibus ex ante at justo. Mauris sed hendrerit felis. Nulla facilisi. Integer tempor mi a egestas rhoncus.",
+        "optimizationGoal": 0
+    },
+    "author": {
+        "id": "095f4dc3-cecc-47a6-a593-9ebbcf1bf09c",
+        "image": {
+            "imageUrl": "resources/images/users/profiles/095f4dc3-cecc-47a6-a593-9ebbcf1bf09c_person3.jpg",
+            "imageData": "",
+            "mimeType": "image/jpeg",
+            "name": "person3.jpg"
+        },
+        "companies": [],
+        "userPreferences": {
+            "generalOptions": {
+                "taskGridColumns": [],
+                "colorScheme": 0,
+                "tokenVisibility": 0,
+                "userMessageDisplayFormat": 0,
+                "systemMessageDisplayFormat": 0
+            },
+            "tokenOptions": [],
+            "tagOptions": []
+        },
+        "userName": "BigJoe",
+        "email": "superadmin@utb.cz",
+        "password": null,
+        "role": 0
+    },
+    "members": [
+        {
+            "id": "095f4dc3-cecc-47a6-a593-9ebbcf1bf09c",
+            "image": {
+                "imageUrl": "resources/images/users/profiles/095f4dc3-cecc-47a6-a593-9ebbcf1bf09c_person3.jpg",
+                "imageData": "",
+                "mimeType": "image/jpeg",
+                "name": "person3.jpg"
+            },
+            "companies": [],
+            "userPreferences": {
+                "generalOptions": {
+                    "taskGridColumns": [],
+                    "colorScheme": 0,
+                    "tokenVisibility": 0,
+                    "userMessageDisplayFormat": 0,
+                    "systemMessageDisplayFormat": 0
+                },
+                "tokenOptions": [],
+                "tagOptions": []
+            },
+            "userName": "BigJoe",
+            "email": "superadmin@utb.cz",
+            "password": null,
+            "role": 0
+        },
+        {
+            "id": "96a9035b-ebac-467f-8d04-eca516ca322f",
+            "image": {
+                "imageUrl": "resources/images/users/profiles/96a9035b-ebac-467f-8d04-eca516ca322f_person1.jpg",
+                "imageData": "",
+                "mimeType": "image/jpeg",
+                "name": "person1.jpg"
+            },
+            "companies": [],
+            "userPreferences": {
+                "generalOptions": {
+                    "taskGridColumns": [],
+                    "colorScheme": 0,
+                    "tokenVisibility": 0,
+                    "userMessageDisplayFormat": 0,
+                    "systemMessageDisplayFormat": 0
+                },
+                "tokenOptions": [],
+                "tagOptions": []
+            },
+            "userName": "TestPerson1",
+            "email": "person1@gmail.com",
+            "password": null,
+            "role": 0
+        },
+        {
+            "id": "5715ff21-a388-4209-9109-b4a502733733",
+            "image": {
+                "imageUrl": "resources/images/users/profiles/5715ff21-a388-4209-9109-b4a502733733_person2.jpg",
+                "imageData": "",
+                "mimeType": "image/jpeg",
+                "name": "person2.jpg"
+            },
+            "companies": [],
+            "userPreferences": {
+                "generalOptions": {
+                    "taskGridColumns": [],
+                    "colorScheme": 0,
+                    "tokenVisibility": 0,
+                    "userMessageDisplayFormat": 0,
+                    "systemMessageDisplayFormat": 0
+                },
+                "tokenOptions": [],
+                "tagOptions": []
+            },
+            "userName": "TestPerson2",
+            "email": "person2@gmail.com",
+            "password": null,
+            "role": 0
+        }
+    ],
+    "memberGroups": [
+        {
+            "id": "f826971e-1e2c-450a-a912-e4c270303fd3",
+            "address": null,
+            "image": {
+                "imageUrl": "",
+                "imageData": "",
+                "mimeType": "",
+                "name": ""
+            },
+            "users": [],
+            "name": "Faculty of Applied Informatics - Tomas Bata University in Zlín",
+            "nameAbbreviation": "FAI - TBU"
+        }
+    ],
+    "messages": [],
+    "solutions": [],
+    "logs": [],
+    "tags": [
+        {
+            "id": "1362f4ed-0835-4d42-be7b-48fc85134f90",
+            "tag": "TAG_1",
+            "taskCount": 1
+        },
+        {
+            "id": "f5029622-b1e7-4d64-bfba-649501750d40",
+            "tag": "TAG_2",
+            "taskCount": 1
+        },
+        {
+            "id": "49595f97-e41d-4298-8f4b-b6b45529a52f",
+            "tag": "TAG_3",
+            "taskCount": 1
+        }
+    ],
+    "dateUpdated": "2026-03-24T23:35:33.259423Z",
+    "dateCreated": "2026-03-24T23:35:33.259423Z",
+    "state": 1,
+    "currentIteration": 0,
+    "iterationsValid": 0,
+    "iterationsInvalidConsecutive": 0,
+    "processingErrors": []
+}
